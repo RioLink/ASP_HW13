@@ -1,0 +1,9 @@
+﻿<h2>Головна сторінка</h2>
+
+<div class="mb-4">
+    @await Component.InvokeAsync("LatestPosts", new { compact = true })
+</div>
+
+<div>
+    @await Component.InvokeAsync("TopProducts")
+</div>

@@ -1,0 +1,13 @@
+﻿@{
+    string role = "Admin";
+}
+
+<ul class="nav">
+    <li class="nav-item"><a asp-controller="Home" asp-action="Index" class="nav-link text-white">Головна</a></li>
+    <li class="nav-item"><a asp-controller="Products" asp-action="Index" class="nav-link text-white">Товари</a></li>
+
+    @if (role == "Admin")
+    {
+        <li class="nav-item"><a href="#" class="nav-link text-warning">Панель адміністратора</a></li>
+    }
+</ul>

@@ -1,0 +1,10 @@
+﻿@model ASP_HW13.Models.Product
+
+<div class="card m-2" style="width: 18rem;">
+    <img src="@Model.ImageUrl" class="card-img-top" alt="@Model.Name">
+    <div class="card-body">
+        <h5 class="card-title">@Model.Name</h5>
+        <p class="card-text">@Model.Description</p>
+        <p class="fw-bold text-success">@Model.Price грн</p>
+    </div>
+</div>

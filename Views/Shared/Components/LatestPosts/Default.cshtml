@@ -1,0 +1,8 @@
+﻿@model List<string>
+<h4>Останні пости</h4>
+<ul class="list-group">
+    @foreach (var p in Model)
+    {
+        <li class="list-group-item">@p</li>
+    }
+</ul>

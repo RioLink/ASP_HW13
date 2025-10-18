@@ -1,0 +1,9 @@
+﻿@model List<ASP_HW13.Models.Product>
+
+<h4>Популярні товари</h4>
+<div class="d-flex flex-wrap">
+    @foreach (var p in Model)
+    {
+        @await Html.PartialAsync("_ProductCard", p)
+    }
+</div>
